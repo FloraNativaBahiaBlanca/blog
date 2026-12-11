@@ -152,6 +152,10 @@ Todos conocemos el clásico cedrón, de aroma alimonado (*Aloysia citrodora*). S
 
 Si bien se trata de un arbusto de entre 1 y 3 metros de altura, es posible darle forma de arbolito mediante la poda. Posee un gran potencial ornamental y también se recomienda para formar cercos vivos, debido a su ramificación desde la base. Florece en primavera y verano, y tanto sus flores como sus hojas son muy aromáticas. Se puede reproducir por semillas y esquejes.
 
+<div style="background-color: #E8F7EA; border-left: 4px solid #68D070; padding: 8px 12px; margin: 12px 0; border-radius: 4px; color: #1E4D24; font-size: 0.88em; line-height: 1.4;">
+  Para más información sobre esta especie haz click <a href="https://floranativabb.com.ar/Aloysia-gratissima/" style="color: #2A7A33; font-weight: bold; text-decoration: underline;">aquí</a>.
+</div>
+
 ![Ejemplar de Cedrón del Monte en el Departamento de Agronomía, UNS, Bahía Blanca](/assets/images/Imagenes/cedron.webp)
 
 <center><font color="grey">Ejemplar de Cedrón del Monte en un cantero del Departamento de Agronomía (UNS), Bahía Blanca.
